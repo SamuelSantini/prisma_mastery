@@ -1,0 +1,14 @@
+async function criadordeDados(){
+    const user = await prisma.user.create({
+        data: {
+            id : "1",
+            nome: "John Doe",
+            email: "john.doe@example.com",
+            senha: "123456",
+            criadoEm: new Date(),
+            atualizadoEm: new Date(),
+        }
+    });
+    console.log(user);
+}
+criadordeDados();
